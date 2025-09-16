@@ -1,0 +1,46 @@
+{
+    // editor theme
+    "workbench.colorTheme": "Default Light Modern",
+
+    // editor font
+    "editor.fontSize": 16,
+
+    // terminal font
+    "terminal.integrated.fontFamily": "'Menlo'",
+    "terminal.integrated.fontSize": 16,
+
+    // disable welcome screen
+    "workbench.editor.empty.hint": "hidden",
+    "update.showReleaseNotes": false,
+    "workbench.startupEditor": "none",
+
+    // disable copilot features
+    "chat.commandCenter.enabled": false,
+    "terminal.integrated.initialHint": false,
+
+    // disable workspace restore
+    "window.restoreWindows": "none",
+    "terminal.integrated.persistentSessionReviveProcess": "never",
+
+    // set column border
+    "editor.rulers": [80],
+
+    // new line at the end of file
+    "files.insertFinalNewline": true,
+
+    // disable word based suggestions
+    "editor.wordBasedSuggestions": "off",
+
+    // language specific settings: C
+    "[c]": {
+        "editor.tabSize": 8,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": true
+    },
+    "[cpp]": {
+        "editor.tabSize": 8,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": true
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}
