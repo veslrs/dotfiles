@@ -1,0 +1,22 @@
+{
+    // theme
+    "workbench.colorTheme": "Default Light Modern",
+    // disable welcome screen
+    "workbench.welcomePage.extraAnnouncements": false,
+    "workbench.welcomePage.walkthroughs.openOnInstall": false,
+    "workbench.startupEditor": "none",
+    // font
+    "editor.fontSize": 16,
+    "terminal.integrated.fontSize": 16,
+    // disable restoring sessions
+    "window.restoreWindows": "none",
+    "terminal.integrated.persistentSessionReviveProcess": "never",
+    // set column border
+    "editor.rulers": [80],
+    // new line at the end of file
+    "files.insertFinalNewline": true,
+    // disable word based suggestions
+    "editor.wordBasedSuggestions": "off",
+    // disable release notes
+    "update.showReleaseNotes": false,
+}
